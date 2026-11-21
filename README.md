@@ -48,6 +48,7 @@
 - MCP (Model Context Protocol): Exploring MCP architecture, tool integration, and AI agent interactions.
 - AI-Assisted Testing: Exploring AI-powered test case generation, test script creation, test analysis, and test automation workflows.
 - AI in Test Automation: Learning how LLMs and AI agents can improve software testing efficiency and automation.
+- AI Agent-Based Testing: Exploring autonomous AI agents for test planning, test execution, defect identification, and intelligent test automation.
 
 • Actively Looking for Opportunities In:
 
