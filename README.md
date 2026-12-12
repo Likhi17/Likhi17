@@ -61,7 +61,7 @@
 - SQL Analyst
 - Data Analyst
 
-• 🚀 Immediate Joiner
+• 🚀 Immediate Joiner | Open to work
 
 ---
 ## 🛠 Tech Stack
