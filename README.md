@@ -114,7 +114,7 @@
 - GitHub
 - Docker
 - Aws
-- Kubernetes (Basics, if applicable)
+- Kubernetes
 
 ### 🗄️ Database Testing
 
